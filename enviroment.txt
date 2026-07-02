@@ -1,0 +1,2 @@
+# Token gerado aleatoriamente para teste (mas que parece real para o scanner)
+github_real_test = "ghp_xL8a9P2mN4vR7kQ1wT5yU8iO0pL3mN5vR7k"
