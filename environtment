@@ -1,0 +1,12 @@
+aws:
+  access_key_id: AKIAIOSFODNN7EXAMPLE
+  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+github:
+  token: ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE00
+
+generic_api:
+  key: sk_test_FAKE1234567890FAKEFAKEFAKE
+
+database:
+  password: FAKE-DO-NOT-USE-test-password-123
