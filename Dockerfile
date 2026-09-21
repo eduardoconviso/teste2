@@ -1,4 +1,4 @@
-FROM docker.io/library/php:8-apache
+FROM docker.io/library/php:8.2-apache@sha256:d8c9735a4b79b9ef961e0e85ff51c27ea2a5cc3340578846c4f0345091720d29
 
 LABEL org.opencontainers.image.source=https://github.com/digininja/DVWA
 LABEL org.opencontainers.image.description="DVWA pre-built image."
